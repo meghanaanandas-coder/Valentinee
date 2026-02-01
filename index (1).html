@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentine 💖</title>
+<style>
+body {
+    background: linear-gradient(#ffd6e8, #ffeef6);
+    font-family: 'Comic Sans MS', cursive;
+    text-align: center;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: #fff0f7;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(255,105,180,0.3);
+    width: 300px;
+}
+
+h1 {
+    color: #ff4f9a;
+}
+
+.bunny {
+    font-size: 70px;
+}
+
+button {
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+#yes {
+    background: #ff69b4;
+    color: white;
+}
+
+#no {
+    background: #ffc1dc;
+    position: absolute;
+}
+
+#yay {
+    display: none;
+    color: #ff2f92;
+}
+</style>
+</head>
+
+<body>
+<div class="container" id="question">
+    <div class="bunny">🐰</div>
+    <h1>Hameed,<br>will you be my Valentine? 💕</h1>
+    <button id="yes" onclick="showYay()">Yes 💖</button>
+</div>
+
+<button id="no" onmouseover="moveNo()">No 🙈</button>
+
+<div class="container" id="yay">
+    <h1>YAYYYY!! 🎉💗</h1>
+    <div style
